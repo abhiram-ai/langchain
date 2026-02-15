@@ -1,0 +1,3 @@
+# Environments
+.venv/
+uv.lock
